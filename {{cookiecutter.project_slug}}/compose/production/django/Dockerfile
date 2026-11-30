@@ -6,20 +6,6 @@ WORKDIR ${APP_HOME}
 COPY ./package.json ./package-lock.json ${APP_HOME}
 RUN npm ci && npm cache clean --force
 COPY . ${APP_HOME}
-{%- if cookiecutter.frontend_pipeline == 'Webpack' and cookiecutter.use_whitenoise == 'n' %}
-{%- if cookiecutter.cloud_provider == 'AWS' %}
-ARG DJANGO_AWS_STORAGE_BUCKET_NAME
-ENV DJANGO_AWS_STORAGE_BUCKET_NAME=${DJANGO_AWS_STORAGE_BUCKET_NAME}
-ARG DJANGO_AWS_S3_CUSTOM_DOMAIN
-ENV DJANGO_AWS_S3_CUSTOM_DOMAIN=${DJANGO_AWS_S3_CUSTOM_DOMAIN}
-{%- elif cookiecutter.cloud_provider == 'GCP' %}
-ARG DJANGO_GCP_STORAGE_BUCKET_NAME
-ENV DJANGO_GCP_STORAGE_BUCKET_NAME=${DJANGO_GCP_STORAGE_BUCKET_NAME}
-{%- elif cookiecutter.cloud_provider == 'Azure' %}
-ARG DJANGO_AZURE_ACCOUNT_NAME
-ENV DJANGO_AZURE_ACCOUNT_NAME=${DJANGO_AZURE_ACCOUNT_NAME}
-{%- endif %}
-{%- endif %}
 RUN npm run build
 {%- endif %}
 # define an alias for the specific python version used in this file.
@@ -109,8 +95,9 @@ RUN chmod +x /start-flower
 COPY --from=python-build-stage --chown=django:django ${APP_HOME} ${APP_HOME}
 
 {%- if cookiecutter.cloud_provider == 'None' %}
-# explicitly create the media folder before changing ownership below
-RUN mkdir -p ${APP_HOME}/{{ cookiecutter.project_slug }}/media
+# explicitly create the media folder and make django its owner (nginx serves it, django writes uploads)
+RUN mkdir -p ${APP_HOME}/{{ cookiecutter.project_slug }}/media \
+  && chown django:django ${APP_HOME}/{{ cookiecutter.project_slug }}/media
 {%- endif %}
 
 # make django owner of the WORKDIR directory as well.

@@ -3,6 +3,279 @@ All enhancements and patches to Cookiecutter Django will be documented in this f
 
 <!-- GENERATOR_PLACEHOLDER -->
 
+## 2026.11.24
+
+
+### Updated
+
+- Update django-anymail to 15.3 ([#7134](https://github.com/cookiecutter/cookiecutter-django/pull/7134))
+
+- Update sentry-sdk to 3.0.0 ([#7123](https://github.com/cookiecutter/cookiecutter-django/pull/7123))
+
+- Bump sass-loader from 17.1.0 to 17.1.1 ([#7130](https://github.com/cookiecutter/cookiecutter-django/pull/7130))
+
+- Bump @babel/core from 8.1.2 to 8.1.3 ([#7129](https://github.com/cookiecutter/cookiecutter-django/pull/7129))
+
+- Bump amazon/aws-cli from 2.41.2 to 2.42.1 ([#7128](https://github.com/cookiecutter/cookiecutter-django/pull/7128))
+
+## 2026.11.23
+
+
+### Changed
+
+- Remove `docker/setup-buildx-action` from the generated CI workflow ([#7125](https://github.com/cookiecutter/cookiecutter-django/pull/7125))
+
+### Updated
+
+- Update pyproject-fmt from v2.30.6 to v2.31.2 ([#7110](https://github.com/cookiecutter/cookiecutter-django/pull/7110))
+
+- Update coverage to 7.17.5 ([#7126](https://github.com/cookiecutter/cookiecutter-django/pull/7126))
+
+- Update redis to 8.2.0 ([#7121](https://github.com/cookiecutter/cookiecutter-django/pull/7121))
+
+- Bump postcss-preset-env from 11.6.2 to 11.6.3 ([#7119](https://github.com/cookiecutter/cookiecutter-django/pull/7119))
+
+- Bump webpack from 5.112.2 to 5.113.0 ([#7120](https://github.com/cookiecutter/cookiecutter-django/pull/7120))
+
+- Bump autoprefixer from 10.6.2 to 10.7.0 ([#7118](https://github.com/cookiecutter/cookiecutter-django/pull/7118))
+
+- Bump postcss from 8.5.32 to 8.5.33 ([#7106](https://github.com/cookiecutter/cookiecutter-django/pull/7106))
+
+- Bump traefik from v3.7.18 to v3.7.19 ([#7105](https://github.com/cookiecutter/cookiecutter-django/pull/7105))
+
+- Bump amazon/aws-cli from 2.40.2 to 2.41.2 ([#7117](https://github.com/cookiecutter/cookiecutter-django/pull/7117))
+
+- Update djlint to 1.54.0 ([#7111](https://github.com/cookiecutter/cookiecutter-django/pull/7111))
+
+- Update python-slugify to 9.2.0 ([#7102](https://github.com/cookiecutter/cookiecutter-django/pull/7102))
+
+- Bump nginx from 1.31.8 to 1.31.9 ([#7116](https://github.com/cookiecutter/cookiecutter-django/pull/7116))
+
+- Update ruff to 0.17.6 ([#7112](https://github.com/cookiecutter/cookiecutter-django/pull/7112))
+
+## 2026.11.22
+
+
+### Fixed
+
+- Remove `docker-compose.docs.yml` when Docker is not used ([#7113](https://github.com/cookiecutter/cookiecutter-django/pull/7113))
+
+## 2026.11.16
+
+
+### Changed
+
+- Add spanish translation ([#7005](https://github.com/cookiecutter/cookiecutter-django/pull/7005))
+
+### Updated
+
+- Bump bootstrap from 5.3.8 to 5.3.9 ([#7100](https://github.com/cookiecutter/cookiecutter-django/pull/7100))
+
+- Bump @babel/core from 8.1.0 to 8.1.2 ([#7099](https://github.com/cookiecutter/cookiecutter-django/pull/7099))
+
+- Bump sass from 1.107.1 to 1.108.2 ([#7097](https://github.com/cookiecutter/cookiecutter-django/pull/7097))
+
+- Bump concurrently from 10.0.6 to 10.0.7 ([#7080](https://github.com/cookiecutter/cookiecutter-django/pull/7080))
+
+- Bump traefik from v3.7.16 to v3.7.18 ([#7096](https://github.com/cookiecutter/cookiecutter-django/pull/7096))
+
+- Bump amazon/aws-cli from 2.39.3 to 2.40.2 ([#7095](https://github.com/cookiecutter/cookiecutter-django/pull/7095))
+
+- Update gunicorn to 27.0.1 ([#7089](https://github.com/cookiecutter/cookiecutter-django/pull/7089))
+
+- Update ruff to 0.17.5 ([#7088](https://github.com/cookiecutter/cookiecutter-django/pull/7088))
+
+- Update djlint to 1.50.4 ([#7094](https://github.com/cookiecutter/cookiecutter-django/pull/7094))
+
+- Update django-allauth to 65.22.1 ([#7090](https://github.com/cookiecutter/cookiecutter-django/pull/7090))
+
+- Update sentry-sdk to 2.75.0 ([#7087](https://github.com/cookiecutter/cookiecutter-django/pull/7087))
+
+- Update coverage to 7.17.3 ([#7086](https://github.com/cookiecutter/cookiecutter-django/pull/7086))
+
+- Update django-compressor to 4.7.0 ([#7085](https://github.com/cookiecutter/cookiecutter-django/pull/7085))
+
+- Update psycopg to 3.3.9 ([#7084](https://github.com/cookiecutter/cookiecutter-django/pull/7084))
+
+- Update django-ninja to 1.8.0 ([#7070](https://github.com/cookiecutter/cookiecutter-django/pull/7070))
+
+## 2026.11.6
+
+
+### Fixed
+
+- Check out shell scripts with LF line endings on Windows ([#7063](https://github.com/cookiecutter/cookiecutter-django/pull/7063))
+
+### Updated
+
+- Update djangorestframework-stubs to 3.18.2 ([#7032](https://github.com/cookiecutter/cookiecutter-django/pull/7032))
+
+- Update ruff to 0.17.4 ([#7066](https://github.com/cookiecutter/cookiecutter-django/pull/7066))
+
+- Update celery to 5.7.0 ([#7065](https://github.com/cookiecutter/cookiecutter-django/pull/7065))
+
+- Update sentry-sdk to 2.74.0 ([#7064](https://github.com/cookiecutter/cookiecutter-django/pull/7064))
+
+- Bump @babel/core from 8.0.10 to 8.1.0 ([#7067](https://github.com/cookiecutter/cookiecutter-django/pull/7067))
+
+## 2026.11.5
+
+
+### Changed
+
+- Reject project slugs that conflict with Python keywords or standard-library modules ([#7042](https://github.com/cookiecutter/cookiecutter-django/pull/7042))
+
+### Fixed
+
+- Fix stale virtualenv in local Docker after adding a dependency ([#7030](https://github.com/cookiecutter/cookiecutter-django/pull/7030))
+
+### Documentation
+
+- Add `-T` flag to Docker postgres backup command for non-interactive use ([#7057](https://github.com/cookiecutter/cookiecutter-django/pull/7057))
+
+### Updated
+
+- Update pyproject-fmt from v2.30.3 to v2.30.6 ([#7059](https://github.com/cookiecutter/cookiecutter-django/pull/7059))
+
+- Update coverage to 7.17.2 ([#7058](https://github.com/cookiecutter/cookiecutter-django/pull/7058))
+
+- Bump postcss-preset-env from 11.6.1 to 11.6.2 ([#7062](https://github.com/cookiecutter/cookiecutter-django/pull/7062))
+
+- Bump webpack from 5.112.0 to 5.112.2 ([#7061](https://github.com/cookiecutter/cookiecutter-django/pull/7061))
+
+- Bump webpack-cli from 7.2.3 to 7.3.1 ([#7060](https://github.com/cookiecutter/cookiecutter-django/pull/7060))
+
+## 2026.11.4
+
+
+### Updated
+
+- Bump traefik from v3.7.14 to v3.7.16 ([#7011](https://github.com/cookiecutter/cookiecutter-django/pull/7011))
+
+- Update psycopg to 3.3.8 ([#7056](https://github.com/cookiecutter/cookiecutter-django/pull/7056))
+
+- Bump postcss from 8.5.30 to 8.5.32 ([#7055](https://github.com/cookiecutter/cookiecutter-django/pull/7055))
+
+- Bump webpack-dev-server from 6.0.0 to 6.1.0 ([#7053](https://github.com/cookiecutter/cookiecutter-django/pull/7053))
+
+- Bump sass-loader from 17.0.1 to 17.1.0 ([#7051](https://github.com/cookiecutter/cookiecutter-django/pull/7051))
+
+- Bump autoprefixer from 10.6.1 to 10.6.2 ([#7049](https://github.com/cookiecutter/cookiecutter-django/pull/7049))
+
+- Bump @babel/core from 8.0.7 to 8.0.10 in the babel group ([#7047](https://github.com/cookiecutter/cookiecutter-django/pull/7047))
+
+- Update djlint to 1.49.9 ([#7046](https://github.com/cookiecutter/cookiecutter-django/pull/7046))
+
+- Update django-allauth to 65.21.1 ([#7023](https://github.com/cookiecutter/cookiecutter-django/pull/7023))
+
+- Update django-ninja to 1.7.3 ([#7019](https://github.com/cookiecutter/cookiecutter-django/pull/7019))
+
+## 2026.11.3
+
+
+### Changed
+
+- Remove obsolete `DOCKER_BUILDKIT` and `COMPOSE_DOCKER_CLI_BUILD`  ([#7020](https://github.com/cookiecutter/cookiecutter-django/pull/7020))
+
+### Fixed
+
+- Fix media folder ownership in production Dockerfile ([#7003](https://github.com/cookiecutter/cookiecutter-django/pull/7003))
+
+- Fix Dockerfile mount options for `uv.lock` ([#6987](https://github.com/cookiecutter/cookiecutter-django/pull/6987))
+
+### Updated
+
+- Update django to 6.0.10 ([#7044](https://github.com/cookiecutter/cookiecutter-django/pull/7044))
+
+- Bump nginx from 1.31.6 to 1.31.8 ([#7009](https://github.com/cookiecutter/cookiecutter-django/pull/7009))
+
+- Bump fast-uri from 3.1.8 to 3.1.9 ([#7008](https://github.com/cookiecutter/cookiecutter-django/pull/7008))
+
+- Bump cssnano from 9.6.0 to 9.9.0 ([#6991](https://github.com/cookiecutter/cookiecutter-django/pull/6991))
+
+- Bump sass from 1.105.1 to 1.107.1 ([#6986](https://github.com/cookiecutter/cookiecutter-django/pull/6986))
+
+- Update sentry-sdk to 2.73.0 ([#6998](https://github.com/cookiecutter/cookiecutter-django/pull/6998))
+
+- Bump webpack from 5.111.1 to 5.112.0 ([#6984](https://github.com/cookiecutter/cookiecutter-django/pull/6984))
+
+- Update psycopg to 3.3.7 ([#7036](https://github.com/cookiecutter/cookiecutter-django/pull/7036))
+
+- Bump qs from 6.16.0 to 6.17.1 ([#7022](https://github.com/cookiecutter/cookiecutter-django/pull/7022))
+
+- Update ruff to 0.17.3 ([#7041](https://github.com/cookiecutter/cookiecutter-django/pull/7041))
+
+- Update pillow to 13.0.0 ([#6979](https://github.com/cookiecutter/cookiecutter-django/pull/6979))
+
+- Bump postcss from 8.5.29 to 8.5.30 ([#6976](https://github.com/cookiecutter/cookiecutter-django/pull/6976))
+
+- Update hiredis to 3.5.0 ([#6972](https://github.com/cookiecutter/cookiecutter-django/pull/6972))
+
+- Update sphinx to 9.2.0 ([#6997](https://github.com/cookiecutter/cookiecutter-django/pull/6997))
+
+- Bump launch-editor from 2.14.1 to 2.14.2 ([#6996](https://github.com/cookiecutter/cookiecutter-django/pull/6996))
+
+- Update pytest to 9.2.0 ([#7016](https://github.com/cookiecutter/cookiecutter-django/pull/7016))
+
+- Bump amazon/aws-cli from 2.37.5 to 2.39.3 ([#7035](https://github.com/cookiecutter/cookiecutter-django/pull/7035))
+
+## 2026.10.15
+
+
+### Fixed
+
+- Resolve webpack `publicPath` at runtime instead of build time ([#6895](https://github.com/cookiecutter/cookiecutter-django/pull/6895))
+
+## 2026.10.14
+
+
+### Changed
+
+- Remove unmaintained pixrem dependency ([#6968](https://github.com/cookiecutter/cookiecutter-django/pull/6968))
+
+### Updated
+
+- Bump postcss from 8.5.28 to 8.5.29 ([#6967](https://github.com/cookiecutter/cookiecutter-django/pull/6967))
+
+- Bump postcss-preset-env from 11.5.5 to 11.6.1 ([#6966](https://github.com/cookiecutter/cookiecutter-django/pull/6966))
+
+- Bump cssnano from 9.1.2 to 9.6.0 ([#6965](https://github.com/cookiecutter/cookiecutter-django/pull/6965))
+
+- Bump the babel group across 1 directory with 2 updates ([#6964](https://github.com/cookiecutter/cookiecutter-django/pull/6964))
+
+## 2026.10.13
+
+
+### Updated
+
+- Bump webpack-dev-server from 5.2.6 to 6.0.0 ([#6692](https://github.com/cookiecutter/cookiecutter-django/pull/6692))
+
+- Update pre-commit to 4.7.0 ([#6959](https://github.com/cookiecutter/cookiecutter-django/pull/6959))
+
+- Bump traefik from v3.7.13 to v3.7.14 ([#6957](https://github.com/cookiecutter/cookiecutter-django/pull/6957))
+
+- Bump shell-quote and concurrently ([#6961](https://github.com/cookiecutter/cookiecutter-django/pull/6961))
+
+- Bump proxy-addr from 2.0.7 to 2.0.8 ([#6946](https://github.com/cookiecutter/cookiecutter-django/pull/6946))
+
+- Bump compression from 1.8.1 to 1.8.2 ([#6945](https://github.com/cookiecutter/cookiecutter-django/pull/6945))
+
+- Bump source-map-js from 1.2.1 to 1.2.2 ([#6944](https://github.com/cookiecutter/cookiecutter-django/pull/6944))
+
+- Bump postcss-selector-parser from 7.1.5 to 7.1.6 ([#6943](https://github.com/cookiecutter/cookiecutter-django/pull/6943))
+
+- Update pyproject-fmt from v2.30.1 to v2.30.3 ([#6954](https://github.com/cookiecutter/cookiecutter-django/pull/6954))
+
+- Update sentry-sdk to 2.72.0 ([#6955](https://github.com/cookiecutter/cookiecutter-django/pull/6955))
+
+- Update ruff to 0.17.0 ([#6953](https://github.com/cookiecutter/cookiecutter-django/pull/6953))
+
+- Update python-slugify to 9.1.3 ([#6950](https://github.com/cookiecutter/cookiecutter-django/pull/6950))
+
+- Update djangorestframework to 3.18.3 ([#6949](https://github.com/cookiecutter/cookiecutter-django/pull/6949))
+
+- Update django to 6.0.9 ([#6947](https://github.com/cookiecutter/cookiecutter-django/pull/6947))
+
 ## 2026.10.5
 
 

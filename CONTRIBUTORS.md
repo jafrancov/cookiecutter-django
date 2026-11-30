@@ -384,6 +384,13 @@ Listed in alphabetical order.
     <td></td>
   </tr>
   <tr>
+    <td>Asish Kumar</td>
+    <td>
+      <a href="https://github.com/officialasishkumar">officialasishkumar</a>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
     <td>asmo</td>
     <td>
       <a href="https://github.com/a5m0">a5m0</a>
@@ -524,6 +531,13 @@ Listed in alphabetical order.
     <td></td>
   </tr>
   <tr>
+    <td>Charan Rathore</td>
+    <td>
+      <a href="https://github.com/charan-rathore">charan-rathore</a>
+    </td>
+    <td>huesofbanter</td>
+  </tr>
+  <tr>
     <td>Charlie Macfarlane Brodie</td>
     <td>
       <a href="https://github.com/tannart">tannart</a>
@@ -534,6 +548,13 @@ Listed in alphabetical order.
     <td>Charlie Smith</td>
     <td>
       <a href="https://github.com/chuckus">chuckus</a>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Chirag_gupta</td>
+    <td>
+      <a href="https://github.com/chirag-gupta7">chirag-gupta7</a>
     </td>
     <td></td>
   </tr>
@@ -2232,6 +2253,13 @@ Listed in alphabetical order.
     <td></td>
   </tr>
   <tr>
+    <td>Sam Darwin</td>
+    <td>
+      <a href="https://github.com/sdarwin">sdarwin</a>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
     <td>Sascha</td>
     <td>
       <a href="https://github.com/saschalalala">saschalalala</a>
@@ -2312,6 +2340,13 @@ Listed in alphabetical order.
     <td>Sule Marshall</td>
     <td>
       <a href="https://github.com/suledev">suledev</a>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Surya S</td>
+    <td>
+      <a href="https://github.com/imsurya26">imsurya26</a>
     </td>
     <td></td>
   </tr>
@@ -2503,6 +2538,13 @@ Listed in alphabetical order.
       <a href="https://github.com/reyesvicente">reyesvicente</a>
     </td>
     <td>highcenburg</td>
+  </tr>
+  <tr>
+    <td>Vijaya Rawat</td>
+    <td>
+      <a href="https://github.com/vijayarawat">vijayarawat</a>
+    </td>
+    <td></td>
   </tr>
   <tr>
     <td>Vikas Yadav</td>
