@@ -3,6 +3,58 @@ All enhancements and patches to Cookiecutter Django will be documented in this f
 
 <!-- GENERATOR_PLACEHOLDER -->
 
+## 2026.12.14
+
+
+### Updated
+
+- Bump webpack-dev-server from 6.1.0 to 6.2.1 ([#7188](https://github.com/cookiecutter/cookiecutter-django/pull/7188))
+
+- Bump sass from 1.108.2 to 1.109.0 ([#7193](https://github.com/cookiecutter/cookiecutter-django/pull/7193))
+
+- Bump cssnano from 10.0.1 to 10.1.1 ([#7192](https://github.com/cookiecutter/cookiecutter-django/pull/7192))
+
+- Bump traefik from v3.8.0 to v3.8.1 ([#7191](https://github.com/cookiecutter/cookiecutter-django/pull/7191))
+
+- Bump amazon/aws-cli from 2.43.3 to 2.43.7 ([#7190](https://github.com/cookiecutter/cookiecutter-django/pull/7190))
+
+- Bump webpack-cli from 7.3.1 to 7.3.3 ([#7187](https://github.com/cookiecutter/cookiecutter-django/pull/7187))
+
+- Update ruff to 0.17.7 ([#7185](https://github.com/cookiecutter/cookiecutter-django/pull/7185))
+
+- Update sentry-sdk to 3.1.0 ([#7184](https://github.com/cookiecutter/cookiecutter-django/pull/7184))
+
+- Update djlint to 1.54.8 ([#7180](https://github.com/cookiecutter/cookiecutter-django/pull/7180))
+
+## 2026.12.8
+
+
+### Updated
+
+- Bump cssnano from 9.9.0 to 10.0.1 ([#7169](https://github.com/cookiecutter/cookiecutter-django/pull/7169))
+
+- Update mypy to 2.4.1 ([#7177](https://github.com/cookiecutter/cookiecutter-django/pull/7177))
+
+- Update psycopg to 3.3.10 ([#7176](https://github.com/cookiecutter/cookiecutter-django/pull/7176))
+
+- Bump amazon/aws-cli from 2.42.1 to 2.43.3 ([#7173](https://github.com/cookiecutter/cookiecutter-django/pull/7173))
+
+- Update django-debug-toolbar to 9.0.0 ([#7172](https://github.com/cookiecutter/cookiecutter-django/pull/7172))
+
+- Update uvicorn to 0.56.0 ([#7171](https://github.com/cookiecutter/cookiecutter-django/pull/7171))
+
+- Update python-slugify to 9.2.1 ([#7170](https://github.com/cookiecutter/cookiecutter-django/pull/7170))
+
+- Bump concurrently from 10.0.7 to 10.1.0 ([#7168](https://github.com/cookiecutter/cookiecutter-django/pull/7168))
+
+- Bump the babel group across 1 directory with 2 updates ([#7167](https://github.com/cookiecutter/cookiecutter-django/pull/7167))
+
+- Update django-stubs to 6.1.3 ([#7162](https://github.com/cookiecutter/cookiecutter-django/pull/7162))
+
+- Update django-allauth to 65.23.1 ([#7161](https://github.com/cookiecutter/cookiecutter-django/pull/7161))
+
+- Update djlint to 1.54.5 ([#7158](https://github.com/cookiecutter/cookiecutter-django/pull/7158))
+
 ## 2026.12.2
 
 
