@@ -1,6 +1,6 @@
 [project]
 name = "cookiecutter-django"
-version = "2026.12.14"
+version = "2026.12.21"
 description = "A Cookiecutter template for creating production-ready Django projects quickly."
 readme = "README.md"
 keywords = [
@@ -32,7 +32,7 @@ dependencies = [
   "binaryornot==0.6.0",
   "cookiecutter==2.7.1",
   "django-upgrade==1.33.0",
-  "djlint==1.54.8",
+  "djlint==1.54.9",
   "gitpython==3.2.1",
   "jinja2==3.1.6",
   "pre-commit==4.7.0",
@@ -40,12 +40,12 @@ dependencies = [
   "pytest==9.2.0",
   "pytest-cookies==0.7",
   "pytest-instafail==0.5",
-  "pytest-xdist==3.8.0",
-  "pyyaml==6.0.4",
+  "pytest-xdist==3.9.0",
+  "pyyaml==6.0.5",
   "requests==2.34.2",
-  "ruff==0.17.7",
+  "ruff==0.17.8",
   "sh==2.4.0; sys_platform!='win23'",
-  "tox==4.68.3",
+  "tox==4.70.0",
   "tox-uv>=1.17",
 ]
 urls = { Repository = "https://github.com/cookiecutter/cookiecutter-django" }
